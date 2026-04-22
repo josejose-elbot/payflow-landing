@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PayFlow - Pagos Simples y Rápidos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; background: #0a0a0f; color: #fff; line-height: 1.6; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    
+    header { padding: 20px 0; position: fixed; width: 100%; top: 0; background: rgba(10,10,15,0.9); backdrop-filter: blur(10px); z-index: 100; }
+    header .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-size: 24px; font-weight: 700; color: #6366f1; }
+    .logo span { color: #fff; }
+    nav a { color: #9ca3af; text-decoration: none; margin-left: 32px; font-size: 14px; transition: color 0.2s; }
+    nav a:hover { color: #fff; }
+    .btn { background: #6366f1; color: #fff; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 500; font-size: 14px; transition: all 0.2s; display: inline-block; }
+    .btn:hover { background: #4f46e5; transform: translateY(-1px); }
+    
+    .hero { padding: 160px 0 100px; text-align: center; }
+    .hero h1 { font-size: 56px; font-weight: 700; line-height: 1.1; margin-bottom: 24px; }
+    .hero h1 span { background: linear-gradient(135deg, #6366f1, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 18px; color: #9ca3af; max-width: 600px; margin: 0 auto 40px; }
+    .hero-btns { display: flex; gap: 16px; justify-content: center; }
+    .btn-secondary { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); }
+    .btn-secondary:hover { background: rgba(255,255,255,0.15); }
+    
+    .features { padding: 100px 0; }
+    .features h2 { font-size: 40px; font-weight: 700; text-align: center; margin-bottom: 60px; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px; }
+    .feature-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 32px; transition: all 0.3s; }
+    .feature-card:hover { border-color: rgba(99,102,241,0.3); transform: translateY(-4px); }
+    .feature-icon { width: 48px; height: 48px; background: rgba(99,102,241,0.1); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 24px; }
+    .feature-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 12px; }
+    .feature-card p { color: #9ca3af; font-size: 15px; }
+    
+    .stats { padding: 80px 0; background: linear-gradient(180deg, transparent, rgba(99,102,241,0.05), transparent); }
+    .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; text-align: center; }
+    .stat-item .number { font-size: 48px; font-weight: 700; color: #6366f1; }
+    .stat-item .label { color: #9ca3af; font-size: 14px; }
+    
+    .cta { padding: 100px 0; text-align: center; }
+    .cta h2 { font-size: 40px; font-weight: 700; margin-bottom: 16px; }
+    .cta p { color: #9ca3af; margin-bottom: 32px; font-size: 18px; }
+    
+    footer { padding: 40px 0; border-top: 1px solid rgba(255,255,255,0.06); text-align: center; color: #6b7280; font-size: 14px; }
+    
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 36px; }
+      .features-grid { grid-template-columns: 1fr; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .hero-btns { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Pay<span>Flow</span></div>
+      <nav>
+        <a href="#features">Características</a>
+        <a href="#pricing">Precios</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <a href="#" class="btn">Empezar Gratis</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Pagos simples,<br><span>veloces y seguros</span></h1>
+      <p>Acepta pagos con tarjeta, transferencias y más. Sin mensualidades escondidas. Comienza en minutos.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn">Crear Cuenta Gratis</a>
+        <a href="#" class="btn btn-secondary">Ver Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="number">50K+</div>
+          <div class="label">Negocios confiando en nosotros</div>
+        </div>
+        <div class="stat-item">
+          <div class="number">99.9%</div>
+          <div class="label">Uptime garantizado</div>
+        </div>
+        <div class="stat-item">
+          <div class="number">&lt;1s</div>
+          <div class="label">Tiempo de procesamiento</div>
+        </div>
+        <div class="stat-item">
+          <div class="number">24/7</div>
+          <div class="label">Soporte especializado</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="container">
+      <h2>¿Por qué elegir PayFlow?</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Pagos Instantáneos</h3>
+          <p>Recibe pagos en tiempo real. El dinero se deposita directamente en tu cuenta en minutos.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Seguridad Avanzada</h3>
+          <p>Certificación PCI-DSS nivel 1. Protegemos cada transacción con encriptación de punta a punta.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Pagos Globales</h3>
+          <p>Acepta métodos de pago locales e internacionales. Visa, Mastercard, AMEX, y más.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3>Dashboard en Tiempo Real</h3>
+          <p>Monitorea todas tus transacciones, métricas y reportes desde un solo panel intuitivo.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔌</div>
+          <h3>Integración Fácil</h3>
+          <p>SDKs y APIs simples para Ruby, Python, Node, PHP y más. Implementa en horas, no días.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💰</div>
+          <h3>Comisiones Transparentes</h3>
+          <p>Solo pagas por transacción. Sin costos mensuales, sin letras pequeñas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>¿Listo para empezar?</h2>
+      <p>Crea tu cuenta gratis y acepta tu primer pago en menos de 5 minutos.</p>
+      <a href="#" class="btn">Crear Cuenta Ahora</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 PayFlow. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
